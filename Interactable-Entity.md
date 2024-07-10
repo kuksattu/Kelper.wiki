@@ -35,6 +35,7 @@
 
 ### Entity Sprite ID
 - This is the sprite ID of the entity in Sprites.xml. In this example it is `interactable_sunny_cat`
+- Note that you can use the Sprite ID's path to use any image from any mod.
 ![image](https://github.com/kuksattu/Kelper/assets/111910177/4d7ac968-5996-4233-bbce-95ad6abbcde4)
 - `idle` animation is played automatically when the entity loads in.
 - `interact` animation is played when the player interacts with the entity.

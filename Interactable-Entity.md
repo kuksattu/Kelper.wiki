@@ -54,6 +54,7 @@
 #### Playing existing animations
 - If the animation ID matches an animation that the player (or skin) already has, it will be played instead.
 - For example setting the Player Animation ID to `throw` will play the throw animation from the player or a respective skin.
+- Setting the Player Animation ID to `idle` and Player Offset to `999` will make the player not react at all.
 
 
 # Skinmod Support

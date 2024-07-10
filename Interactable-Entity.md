@@ -64,3 +64,23 @@
 - You can add the `Player Animation ID` into your skin just like any other animation.
 - ℹ️ You can reskin the `kelper_pet` animation ID just like any other animation ID.
 ![image](https://github.com/kuksattu/Kelper/assets/111910177/42db7b71-76a6-4add-97c9-700dd3fcd116)
+
+
+# Presets
+- Kelper comes with a few existing entities and player animations.
+### Entity Sprite IDs
+- interactable_sunny_cat
+- interactable_sunny_loaf
+- interactable_black_cat
+- interactable_brown_cat
+- interactable_gray_cat
+- interactable_orange_cat
+- interactable_sunny_loaf
+- interactable_pico8
+- qtpi_cali (requires qt.pi's Cat Pack)
+- qtpi_pumpkin (requires qt.pi's Cat Pack)
+
+### Player Animation IDs
+- kelper_touch
+- kelper_reachUp
+- kelper_pet

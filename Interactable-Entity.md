@@ -81,7 +81,7 @@
 - interactable_qtpi_cali (requires qt.pi's Cat Pack)
 - interactable_qtpi_pumpkin (requires qt.pi's Cat Pack)
 - interactable_kelper_coin
-- interactable_pico8
+- interactable_kelper_pico8
 
 ### Player Animation IDs
 - kelper_pet

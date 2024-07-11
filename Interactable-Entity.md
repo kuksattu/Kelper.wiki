@@ -75,12 +75,13 @@
 - interactable_brown_cat
 - interactable_gray_cat
 - interactable_orange_cat
-- interactable_sunny_loaf
 - interactable_pico8
-- qtpi_cali (requires qt.pi's Cat Pack)
-- qtpi_pumpkin (requires qt.pi's Cat Pack)
+- interactable_qtpi_cali (requires qt.pi's Cat Pack)
+- interactable_qtpi_pumpkin (requires qt.pi's Cat Pack)
 
 ### Player Animation IDs
-- kelper_touch
-- kelper_reachUp
 - kelper_pet
+- kelper_reachDown
+- kelper_reachUp
+- kelper_touch
+

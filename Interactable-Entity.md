@@ -29,6 +29,9 @@
 ### Indicator
 - Whether to show the speech bubble or not.
 
+### Flag
+- Sets a flag when the interact animation starts.
+
 ### One Use
 - Makes the entity interactable once per a playthrough of the map.
 - If the entity is loaded again after interacting with it, it will try to play an animation ID `finished` if it finds one.
@@ -75,9 +78,10 @@
 - interactable_brown_cat
 - interactable_gray_cat
 - interactable_orange_cat
-- interactable_pico8
 - interactable_qtpi_cali (requires qt.pi's Cat Pack)
 - interactable_qtpi_pumpkin (requires qt.pi's Cat Pack)
+- interactable_kelper_coin
+- interactable_pico8
 
 ### Player Animation IDs
 - kelper_pet

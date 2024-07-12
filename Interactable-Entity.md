@@ -7,7 +7,7 @@
 
 # Settings
 
-![image](https://github.com/kuksattu/Kelper/assets/111910177/5e116d16-ba70-4aee-be21-dd54006c48ac)
+![image](https://github.com/user-attachments/assets/9d131458-f556-4b65-b60d-8f6a75e5ec07)
 
 ### Editor Sprite
 - The image defined in this path is shown in the Loenn editor.  
@@ -41,7 +41,7 @@
 ### Entity Sprite ID
 - This is the sprite ID of the entity in Sprites.xml. In this example it is `interactable_sunny_cat`
 - Note that you can use the Sprite ID's path to use any image from any mod.
-![image](https://github.com/kuksattu/Kelper/assets/111910177/4d7ac968-5996-4233-bbce-95ad6abbcde4)
+![image](https://github.com/user-attachments/assets/99e53c77-7ef1-49c7-bcb6-47d1509fce32)
 - `idle` animation is played automatically when the entity loads in.
 - `interact` animation is played when the player interacts with the entity.
 - `finished` animation is played when an entity that has been marked `One Use` is loaded again after interacting with it. If not present, `idle` is used.
@@ -55,7 +55,7 @@
 - ⚠️ `kelper_pet` is a special animation ID that **does not** appear in the Sprites.xml. It plays the HonlyHelper pet animation for backwards compatibility with other mods and skins. It is recommended to use this animation ID for all petting purposes.
 - It is recommended to use a unique path for all player animations: `yourNickName_yourModName_yourAnimationName`
 
-![image](https://github.com/kuksattu/Kelper/assets/111910177/063c5e8a-4062-4c4d-ac14-9c2e2cb0a6ed)
+![image](https://github.com/user-attachments/assets/230cdfa7-b84b-450c-ad19-79b22ab613c1)
 
 #### Playing existing animations
 - If the animation ID matches an animation that the player (or skin) already has, it will be played instead.
